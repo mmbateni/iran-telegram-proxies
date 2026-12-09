@@ -1,4 +1,4 @@
-# Telegram MTProto proxies — 100 selected — 2026-12-08 10:31 UTC
+# Telegram MTProto proxies — 100 selected — 2026-12-09 10:41 UTC
 # Source: https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt
 # Tap a tg:// link (or open the HTML page) to add the proxy in Telegram
 # Legend: ✅ alive (TCP responded)  ⚠ unverified (TCP timeout)
@@ -9,35 +9,41 @@ tg://proxy?server=103.190.233.20&port=443&secret=ee00000000000000000000000000000
 # ✅ [faketls ] port=  443  109.206.182.45
 tg://proxy?server=109.206.182.45&port=443&secret=ee2c900b86eb17e4d96361ded4fb40bf5a73657276696365706970652e7275
 
+# ✅ [faketls ] port=  443  134.209.179.191
+tg://proxy?server=134.209.179.191&port=443&secret=eed47c55c3c8a7d3e27f361602410b6a583133342d3230392d3137392d3139312e73736c69702e696f
+
 # ✅ [faketls ] port=  443  135.126.43.249
 tg://proxy?server=135.126.43.249&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665
 
 # ✅ [faketls ] port=  443  139.162.185.240
 tg://proxy?server=139.162.185.240&port=443&secret=ee0c19d0d9e710accc359cdc2b1b3939ef3133392d3136322d3138352d3234302e6261636b6e616d652e696f
 
+# ✅ [faketls ] port=  443  151.248.116.149
+tg://proxy?server=151.248.116.149&port=443&secret=ee00d85706e58f9b5ead3b6c8a08d984df636c6f75642e6d61696c2e7275
+
+# ✅ [faketls ] port=  443  152.237.230.106
+tg://proxy?server=152.237.230.106&port=443&secret=eeef830c043276cb791a3998fe2002da6a7570646174652e6d6963726f736f66742e636f6d
+
 # ✅ [faketls ] port=  443  159.195.209.67
 tg://proxy?server=159.195.209.67&port=443&secret=ee4fb200efee69e1483217f47443884045706574726f766963682e7275
 
-# ✅ [faketls ] port=  443  178.105.94.162
-tg://proxy?server=178.105.94.162&port=443&secret=ee549cd1053722b9e44e7241da6019531d69722e746f74616c6c796e6f74782e636f6d
+# ✅ [faketls ] port=  443  193.23.213.204
+tg://proxy?server=193.23.213.204&port=443&secret=ee5627ca56f4dc1d59ad77547c335bf4bc786170692e6f7a6f6e2e7275
 
-# ✅ [faketls ] port=  443  185.84.159.64
-tg://proxy?server=185.84.159.64&port=443&secret=eeabb6f5983be9a75bf20027a8b61e3c76706c61792e676f6f676c652e636f6d
+# ✅ [faketls ] port=  443  217.144.187.230
+tg://proxy?server=217.144.187.230&port=443&secret=ee68ae8284982465dfcb198342d01cdedb6f7a6f6e2e7275
 
-# ✅ [faketls ] port=  443  194.67.65.203
-tg://proxy?server=194.67.65.203&port=443&secret=ee0c928886ffbc1501abee382d6e9306fc74672e6465767374616b652e7370616365
+# ✅ [faketls ] port=  443  45.135.194.173
+tg://proxy?server=45.135.194.173&port=443&secret=ee978011d78c33a3958d9b1017b17bee297777772e636c6f7564666c6172652e636f6d
 
-# ✅ [faketls ] port=  443  198.244.151.197
-tg://proxy?server=198.244.151.197&port=443&secret=ee156ecd530cf10c313b52ec63d09f4d
+# ✅ [faketls ] port=  443  45.144.136.178
+tg://proxy?server=45.144.136.178&port=443&secret=ee4d97a58a163499bf80dc566173f9ae76636c6f7564666c6172652e636f6d
 
 # ✅ [faketls ] port=  443  46.38.233.231
 tg://proxy?server=46.38.233.231&port=443&secret=ee60255f3756112c304340ab9d7573a8
 
-# ✅ [faketls ] port=  443  5.231.240.201
-tg://proxy?server=5.231.240.201&port=443&secret=ee60949de0752f4dfd4cfe0d596197ff6d7777772e6769746875622e636f6d
-
-# ✅ [faketls ] port=  443  5.9.133.26
-tg://proxy?server=5.9.133.26&port=443&secret=ee0000f00f0f775555fffffff5006e2e692d2d2d2d2d2d696e2e61707063656e7465722e6d732d2d2d2d2d2d
+# ✅ [faketls ] port=  443  47.254.231.224
+tg://proxy?server=47.254.231.224&port=443&secret=ee47c0ce85abd33aac10f02f06fee66ac7617a7572652e6d6963726f736f66742e636f6d
 
 # ✅ [faketls ] port=  443  54.180.157.155
 tg://proxy?server=54.180.157.155&port=443&secret=ee8683c68fe41d1a7d5fa6a146f6ada687617a7572652e6d6963726f736f66742e636f6d
@@ -48,26 +54,17 @@ tg://proxy?server=54.37.17.251&port=443&secret=ee11985e50ce5ca6ab48a4805eb490f1
 # ✅ [faketls ] port=  443  79.137.196.223
 tg://proxy?server=79.137.196.223&port=443&secret=eeee525b778775d1c3b1e2beb8af08e2017777772e636c6f7564666c6172652e636f6d
 
-# ✅ [faketls ] port=  443  85.9.203.208
-tg://proxy?server=85.9.203.208&port=443&secret=eef7e60295a84a0e725ea8ec96e46ef67a73332e616d617a6f6e6177732e636f6d
+# ✅ [faketls ] port=  443  download.antenna-mzt.live
+tg://proxy?server=download.antenna-mzt.live&port=443&secret=ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665
 
-# ✅ [faketls ] port=  443  stargarden.ashwren.xyz
-tg://proxy?server=stargarden.ashwren.xyz&port=443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275
+# ✅ [faketls ] port=  443  palm.ashwren.xyz
+tg://proxy?server=palm.ashwren.xyz&port=443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac617669746f2e7275
 
 # ✅ [faketls ] port=  443  m3.badwwiwn.win
 tg://proxy?server=m3.badwwiwn.win&port=443&secret=eeaa3dafa086fdedb3ba008f1d59a24f7a6d61782e7275
 
-# ✅ [faketls ] port=  443  cdnbarrel.org
-tg://proxy?server=cdnbarrel.org&port=443&secret=ee7e417407b715ff26d9fafff34e31a33b686f66662e7275
-
-# ✅ [faketls ] port=  443  cdncoast.com
-tg://proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275
-
 # ✅ [faketls ] port=  443  cdnmarina.com
 tg://proxy?server=cdnmarina.com&port=443&secret=ee1cb0e93889a416870dfa31b58f59f4bd686f66662e7275
-
-# ✅ [faketls ] port=  443  cdnsurf.org
-tg://proxy?server=cdnsurf.org&port=443&secret=ee1fb41676342ac3d3d3435e63f9d09b35686f66662e7275
 
 # ✅ [faketls ] port=  443  speed-speed.co.uk
 tg://proxy?server=speed-speed.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d
@@ -81,17 +78,20 @@ tg://proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175
 # ✅ [faketls ] port=  443  srv-npmhgf.fxarzna.shop
 tg://proxy?server=srv-npmhgf.fxarzna.shop&port=443&secret=eea552cf103e61cc71148a1a06d828b27e646c2e676f6f676c652e636f6d
 
-# ✅ [faketls ] port=  443  lily.heronglade.space
-tg://proxy?server=lily.heronglade.space&port=443&secret=ee69ddd419c3b2269c2959013a2265f734786170692e6f7a6f6e2e7275
+# ✅ [faketls ] port=  443  flintlark.heronglade.space
+tg://proxy?server=flintlark.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275
 
-# ✅ [faketls ] port=  443  logapo72.kelpmoor.xyz
-tg://proxy?server=logapo72.kelpmoor.xyz&port=443&secret=ee2ad112aa3c927eb2ebec44fd1733cc496f7a6f6e2e7275
+# ✅ [faketls ] port=  443  cdn.powertull.it.com
+tg://proxy?server=cdn.powertull.it.com&port=443&secret=eec08f41ba2df2dcea1ab1a269278b3b8c63646e2e706f77657274756c6c2e69742e636f6d
+
+# ✅ [faketls ] port=  443  delomi54.kelpmoor.xyz
+tg://proxy?server=delomi54.kelpmoor.xyz&port=443&secret=eee788e53ce009b9fbd93be151fb3c9667617669746f2e7275
 
 # ✅ [faketls ] port=  443  max.kimt.click
 tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
 
-# ✅ [faketls ] port=  443  hair.lite64.pro
-tg://proxy?server=hair.lite64.pro&port=443&secret=ee2e525a57eba79e5c53405a2e82321e0b686169722e6c69746536342e70726f
+# ✅ [faketls ] port=  443  media.komkmkonid.online
+tg://proxy?server=media.komkmkonid.online&port=443&secret=ee99a1783b986d3a89662ffaf8ad827a596d656469612e6b6f6d6b6d6b6f6e69642e6f6e6c696e65
 
 # ✅ [faketls ] port=  443  po.lock1.app
 tg://proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275
@@ -117,6 +117,9 @@ tg://proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a
 # ✅ [faketls ] port=  443  core.proxynet.one
 tg://proxy?server=core.proxynet.one&port=443&secret=ee4979a9ce2ee71a636dcf3b305825745a636f72652e70726f78796e65742e6f6e65
 
+# ✅ [faketls ] port=  443  kima.rabotaet.online
+tg://proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65
+
 # ✅ [faketls ] port=  443  rabotaetwork.lol
 tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c
 
@@ -126,14 +129,17 @@ tg://proxy?server=srv-kmgybb.sixlimp.shop&port=443&secret=ee75c62721fd8bb33bcf33
 # ✅ [faketls ] port=  443  srv-bvyoik.smbiran.shop
 tg://proxy?server=srv-bvyoik.smbiran.shop&port=443&secret=ee9d9ef18e7913503689cfddc444782ebe646c2e676f6f676c652e636f6d
 
-# ✅ [faketls ] port=  443  gari91.sorrelbay.xyz
-tg://proxy?server=gari91.sorrelbay.xyz&port=443&secret=eea6765d2e85cb4496f4e0fd16b26b94c4706574726f766963682e7275
+# ✅ [faketls ] port=  443  marble.sorrelbay.xyz
+tg://proxy?server=marble.sorrelbay.xyz&port=443&secret=ee9c38052c4750fa1cf98a9391caf3eb24706574726f766963682e7275
 
-# ✅ [faketls ] port=  443  star.telehelp.top
-tg://proxy?server=star.telehelp.top&port=443&secret=eef42ca8b3d178e709b76b2be95c542f6864726976652e676f6f676c652e636f6d
+# ✅ [faketls ] port=  443  apex.telehelp.top
+tg://proxy?server=apex.telehelp.top&port=443&secret=ee1a61b4dc45ac794038bb0bb26bcbd49d64726976652e676f6f676c652e636f6d
 
-# ✅ [faketls ] port=  443  ethnicity.garbageology.unalienable.teleseryerepaly.com
-tg://proxy?server=ethnicity.garbageology.unalienable.teleseryerepaly.com&port=443&secret=eedd3eb34cad64c5cf10dc277942e08750647a656e2e7275
+# ✅ [faketls ] port=  443  cdn.turboass.live
+tg://proxy?server=cdn.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665
+
+# ✅ [faketls ] port=  443  ultraproxy.shop
+tg://proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275
 
 # ✅ [faketls ] port=  443  dev.vetka.rest
 tg://proxy?server=dev.vetka.rest&port=443&secret=eecdd6a7c79fc13f435c20a0874f0658da6465762e7665746b612e72657374
@@ -141,32 +147,20 @@ tg://proxy?server=dev.vetka.rest&port=443&secret=eecdd6a7c79fc13f435c20a0874f065
 # ✅ [faketls ] port= 8443  13.140.208.52
 tg://proxy?server=13.140.208.52&port=8443&secret=eef84c24eeb7071949f2322e46382f702c636c6f7564666c6172652e636f6d
 
-# ✅ [faketls ] port= 8443  194.146.12.253
-tg://proxy?server=194.146.12.253&port=8443&secret=ee4cdc677c2048afa846136f4a70c05e827777772e6461726b646570742e73746f7265
-
 # ✅ [faketls ] port= 8443  79.137.196.223
 tg://proxy?server=79.137.196.223&port=8443&secret=eeeeacd334a255675ccc880cb6b8c9caf07777772e636c6f7564666c6172652e636f6d
 
-# ✅ [faketls ] port= 8443  gany40.ashwren.xyz
-tg://proxy?server=gany40.ashwren.xyz&port=8443&secret=ee302cabde68f0b8c57ca48b73072cd27662726f777365722e79616e6465782e7275
+# ✅ [faketls ] port= 8443  orbit.ashwren.xyz
+tg://proxy?server=orbit.ashwren.xyz&port=8443&secret=ee48612802fdd28ac10a85c49d5ad6c8ac6f7a6f6e2e7275
 
-# ✅ [faketls ] port= 8443  linenharbor.heronglade.space
-tg://proxy?server=linenharbor.heronglade.space&port=8443&secret=ee251f38427f89013b28f9114a754ee704786170692e6f7a6f6e2e7275
+# ✅ [faketls ] port= 8443  pixelreed.heronglade.space
+tg://proxy?server=pixelreed.heronglade.space&port=8443&secret=ee6fadbef58a18996e50991bf44461d55f786170692e6f7a6f6e2e7275
 
-# ✅ [faketls ] port= 8443  pebble.kelpmoor.xyz
-tg://proxy?server=pebble.kelpmoor.xyz&port=8443&secret=ee7f5e771494e85b136c03fd8ed176b77b617669746f2e7275
-
-# ✅ [faketls ] port= 8443  levira22.sorrelbay.xyz
-tg://proxy?server=levira22.sorrelbay.xyz&port=8443&secret=ee07777dab17a2b6ca34206f724ecf161b62726f777365722e79616e6465782e7275
-
-# ✅ [faketls ] port= 8443  mt.wexproxy.com
-tg://proxy?server=mt.wexproxy.com&port=8443&secret=ee426fd6b96aaad73409bacd2b4653be47636c6f7564666c6172652e636f6d
+# ✅ [faketls ] port= 8443  pearl.sorrelbay.xyz
+tg://proxy?server=pearl.sorrelbay.xyz&port=8443&secret=ee2b12b38a52dd2f28634ffe2c615f7165617669746f2e7275
 
 # ✅ [faketls ] port= 8446  192.248.182.245
 tg://proxy?server=192.248.182.245&port=8446&secret=eeb94b1608c7f4f0ff1bca3ad4abb5cc77617a7572652e6d6963726f736f66742e636f6d
-
-# ✅ [faketls ] port= 2053  31.57.250.144
-tg://proxy?server=31.57.250.144&port=2053&secret=ee2814374ffaea8e31bc5a78ea4e775c91646c2e676f6f676c652e636f6d
 
 # ✅ [faketls ] port= 2053  62.238.63.128
 tg://proxy?server=62.238.63.128&port=2053&secret=eee321fe5a93ea7ebe35e4aef538b65a83736c6173686e6572642e636f6d
@@ -174,8 +168,8 @@ tg://proxy?server=62.238.63.128&port=2053&secret=eee321fe5a93ea7ebe35e4aef538b65
 # ✅ [faketls ] port= 9443  66.63.162.192
 tg://proxy?server=66.63.162.192&port=9443&secret=eeaf476670f9161514e051899e390297aa7777772e636c6f7564666c6172652e636f6d
 
-# ✅ [faketls ] port=19443  79.137.196.223
-tg://proxy?server=79.137.196.223&port=19443&secret=ee34faea79631cc8b7b884a3d513857e7b7777772e636c6f7564666c6172652e636f6d
+# ✅ [faketls ] port=10443  79.137.196.223
+tg://proxy?server=79.137.196.223&port=10443&secret=ee63fccdeb9951e5f99d66d274148278b97777772e636c6f7564666c6172652e636f6d
 
 # ✅ [faketls ] port= 7777  82.27.116.170
 tg://proxy?server=82.27.116.170&port=7777&secret=ee1eff1da6834c450e56b13426617f16d67777772e6d6963726f736f66742e636f6d
@@ -183,50 +177,71 @@ tg://proxy?server=82.27.116.170&port=7777&secret=ee1eff1da6834c450e56b13426617f1
 # ✅ [faketls ] port= 1234  85.133.200.243
 tg://proxy?server=85.133.200.243&port=1234&secret=ee1603010200010001fc030386e24c3add63646e2e79656b74616e65742e636f6d
 
-# ✅ [faketls ] port=  853  owner-explain.top
-tg://proxy?server=owner-explain.top&port=853&secret=ee54ce330e4690cc297d2b031ff3f288b06d742e616b656e61692e636c69636b
+# ✅ [faketls ] port=   88  www.hamrahe-man.ir-gq.sts.com.azeqagk-mjfaa.info
+tg://proxy?server=www.hamrahe-man.ir-gq.sts.com.azeqagk-mjfaa.info&port=88&secret=ee0000f00f0f775555fffffff5006e2e69626973636f7474692e79656b74616e65742e636f6d
 
-# ✅ [dd      ] port=  443  176.117.107.50
-tg://proxy?server=176.117.107.50&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
+# ✅ [faketls ] port= 8880  quartz-6p8v-ridge-53.matialz.ir
+tg://proxy?server=quartz-6p8v-ridge-53.matialz.ir&port=8880&secret=ee1a0aa749f0f5e8b09db4a4bec06371b3686172626f722d3978346b2d736c6174652d36382e6d617469616c7a2e6972
 
-# ✅ [dd      ] port=  443  85.133.200.240
-tg://proxy?server=85.133.200.240&port=443&secret=dd1603010200010001fc030386e24c3add
+# ✅ [dd      ] port=  443  135.181.74.183
+tg://proxy?server=135.181.74.183&port=443&secret=dd79e7010200010007f0030386e24c3add
+
+# ✅ [dd      ] port=  443  176.117.107.91
+tg://proxy?server=176.117.107.91&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793
+
+# ✅ [dd      ] port=  443  176.65.135.69
+tg://proxy?server=176.65.135.69&port=443&secret=dd79e7010200010007f0030386e24c3add
+
+# ✅ [dd      ] port=  443  45.43.92.149
+tg://proxy?server=45.43.92.149&port=443&secret=dd91e22862830fa52c8ccba7309574af6b
+
+# ✅ [dd      ] port=  443  65.108.123.76
+tg://proxy?server=65.108.123.76&port=443&secret=dd79e7010200010007f0030386e24c3add
+
+# ✅ [dd      ] port=  443  65.109.106.132
+tg://proxy?server=65.109.106.132&port=443&secret=dd79e7010200010007f0030386e24c3add
+
+# ✅ [dd      ] port=  443  85.133.200.234
+tg://proxy?server=85.133.200.234&port=443&secret=dd1603010200010001fc030386e24c3add
 
 # ✅ [dd      ] port=  443  91.107.140.144
 tg://proxy?server=91.107.140.144&port=443&secret=dd79e7010200010007f0030386e24c3add
 
-# ✅ [dd      ] port=  443  95.217.193.214
-tg://proxy?server=95.217.193.214&port=443&secret=dd79e7010200010007f0030386e24c3add
+# ✅ [dd      ] port=  443  95.85.231.170
+tg://proxy?server=95.85.231.170&port=443&secret=ddcea8e7046ec9938ff48bee49cc3ef048
 
 # ✅ [dd      ] port=  443  bo0ji.co.uk
 tg://proxy?server=bo0ji.co.uk&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b
 
-# ✅ [dd      ] port=  443  join-to-maxvpn.maxvpn.me
-tg://proxy?server=join-to-maxvpn.maxvpn.me&port=443&secret=dda6f7b4e1a9d2bbd17d76fe91a0aa47a2
+# ✅ [dd      ] port=  443  sop1.foodpatuy.ir
+tg://proxy?server=sop1.foodpatuy.ir&port=443&secret=dd104462821249bd7ac519130220c25d09
+
+# ✅ [dd      ] port=  443  dash1.mallrooh.info
+tg://proxy?server=dash1.mallrooh.info&port=443&secret=dd104462821249bd7ac519130220c25d09
+
+# ✅ [dd      ] port= 8443  148.251.77.154
+tg://proxy?server=148.251.77.154&port=8443&secret=dd104462821249bd7ac519130220c25d09
 
 # ✅ [dd      ] port= 8443  162.55.45.247
 tg://proxy?server=162.55.45.247&port=8443&secret=dd104462821249bd7ac519130220c25d09
 
-# ✅ [dd      ] port= 8443  178.105.249.190
-tg://proxy?server=178.105.249.190&port=8443&secret=dd104462821249bd7ac519130220c25d09
-
-# ✅ [dd      ] port= 8443  5.222.17.103
-tg://proxy?server=5.222.17.103&port=8443&secret=dd104462821249bd7ac519130220c25d09
+# ✅ [dd      ] port= 8443  172.237.96.61
+tg://proxy?server=172.237.96.61&port=8443&secret=dd104462821249bd7ac519130220c25d09
 
 # ✅ [dd      ] port= 8443  5.222.25.221
 tg://proxy?server=5.222.25.221&port=8443&secret=dd104462821249bd7ac519130220c25d09
 
-# ✅ [dd      ] port= 8443  ava.goooalir.co.uk
-tg://proxy?server=ava.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
+# ✅ [dd      ] port= 8443  mci.ertasf.co.uk
+tg://proxy?server=mci.ertasf.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
 
-# ✅ [dd      ] port= 8443  kkop.masi.ir.he6fhd.ru
-tg://proxy?server=kkop.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
+# ✅ [dd      ] port= 8443  17fh.masi.ir.he6fhd.ru
+tg://proxy?server=17fh.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
 
-# ✅ [dd      ] port= 8443  21.mmd1.meli-n12.info
-tg://proxy?server=21.mmd1.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09
+# ✅ [dd      ] port= 8443  3621.mmd1.meli-n12.info
+tg://proxy?server=3621.mmd1.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09
 
-# ✅ [dd      ] port= 8443  61.new1.ramkal12.uk
-tg://proxy?server=61.new1.ramkal12.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
+# ✅ [dd      ] port= 8443  11.new1.ramkal12.uk
+tg://proxy?server=11.new1.ramkal12.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
 
 # ✅ [dd      ] port= 8880  194.60.228.122
 tg://proxy?server=194.60.228.122&port=8880&secret=dd1603010200010001fc030386e24c3add
@@ -240,23 +255,35 @@ tg://proxy?server=50.116.37.226&port=4366&secret=dd79e344818749bd7ac519130220c25
 # ✅ [dd      ] port= 8880  87.248.129.9
 tg://proxy?server=87.248.129.9&port=8880&secret=dd1603010200010001fc030386e24c3add
 
-# ✅ [dd      ] port= 8880  87.248.144.212
-tg://proxy?server=87.248.144.212&port=8880&secret=dd79e344818749bd7ac519130220c25d09
+# ✅ [dd      ] port= 8880  87.248.144.222
+tg://proxy?server=87.248.144.222&port=8880&secret=dd1603010200010001fc030386e24c3add
 
-# ✅ [dd      ] port= 8880  87.248.149.213
-tg://proxy?server=87.248.149.213&port=8880&secret=dd79e344818749bd7ac519130220c25d09
+# ✅ [dd      ] port= 8880  87.248.149.217
+tg://proxy?server=87.248.149.217&port=8880&secret=dd1603010200010001fc030386e24c3add
 
-# ✅ [dd      ] port=    6  95.135.125.216
-tg://proxy?server=95.135.125.216&port=6&secret=dd1dab187b807c92e27db40492e329403a
+# ✅ [dd      ] port= 4455  naznazi.co.uk
+tg://proxy?server=naznazi.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
 
-# ✅ [dd      ] port= 4455  jadaid.pspro9.co.uk
-tg://proxy?server=jadaid.pspro9.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09
+# ✅ [dd      ] port= 4366  proxy.irmnets.com
+tg://proxy?server=proxy.irmnets.com&port=4366&secret=dd79e344818749bd7ac519130220c25d09
 
 # ✅ [basic   ] port=  443  144.124.243.131
 tg://proxy?server=144.124.243.131&port=443&secret=9f6c1058cada063b8372432f1fbc056e
 
-# ✅ [basic   ] port=  443  85.133.194.17
-tg://proxy?server=85.133.194.17&port=443&secret=1603010200010001fc030386e24c3add
+# ✅ [basic   ] port=  443  194.29.79.103
+tg://proxy?server=194.29.79.103&port=443&secret=82ef81bd45a9f220e4684b4ee01809e3
+
+# ✅ [basic   ] port=  443  212.108.98.204
+tg://proxy?server=212.108.98.204&port=443&secret=1603010200010001fc030386e24c3add
+
+# ✅ [basic   ] port=  443  51.158.202.65
+tg://proxy?server=51.158.202.65&port=443&secret=083fe0c452e2407d835537872f097c54
+
+# ✅ [basic   ] port=  443  72.56.25.83
+tg://proxy?server=72.56.25.83&port=443&secret=8d5d905ac8e48a0e931c4701502bf252
+
+# ✅ [basic   ] port=  443  85.133.194.18
+tg://proxy?server=85.133.194.18&port=443&secret=1603010200010001fc030386e24c3add
 
 # ✅ [basic   ] port=  443  91.107.240.173
 tg://proxy?server=91.107.240.173&port=443&secret=f4413c17777a0b2654e88f47268d9370
@@ -264,41 +291,14 @@ tg://proxy?server=91.107.240.173&port=443&secret=f4413c17777a0b2654e88f47268d937
 # ✅ [basic   ] port=  443  91.244.71.39
 tg://proxy?server=91.244.71.39&port=443&secret=9f4c8a2e7b1d6035c9a4e82f6b3d107a
 
-# ✅ [basic   ] port=  443  beartunnel.co
-tg://proxy?server=beartunnel.co&port=443&secret=3a9f7c8b1e2d4f6a5c0b9d8e7f1a2c3d
+# ✅ [basic   ] port=  443  iphone.sincevidaokthen.co.uk
+tg://proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872
 
-# ✅ [basic   ] port=  443  roto.sincevidaokthen.co.uk
-tg://proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7
+# ✅ [basic   ] port=  443  api.esantion.info
+tg://proxy?server=api.esantion.info&port=443&secret=00000000000000000000000000000000
 
-# ✅ [basic   ] port=  443  www.esantion.info
-tg://proxy?server=www.esantion.info&port=443&secret=00000000000000000000000000000000
+# ✅ [basic   ] port=  443  status.munfa.ir
+tg://proxy?server=status.munfa.ir&port=443&secret=79e344818749bd7ac519130220c25d09
 
 # ✅ [basic   ] port=  443  api.com.mur-mur.cv
 tg://proxy?server=api.com.mur-mur.cv&port=443&secret=1603010200010001fc030386e24c3add
-
-# ✅ [basic   ] port=  443  api.google.com.shansibezanim-co.cfd
-tg://proxy?server=api.google.com.shansibezanim-co.cfd&port=443&secret=1690010222018701fc030386e36c4bdd
-
-# ✅ [basic   ] port= 8443  135.181.213.126
-tg://proxy?server=135.181.213.126&port=8443&secret=104462821249bd7ac519130220c25d09
-
-# ✅ [basic   ] port= 8443  5.222.38.9
-tg://proxy?server=5.222.38.9&port=8443&secret=1603010200010001fc030386e24c3add
-
-# ✅ [basic   ] port= 8443  5.222.76.65
-tg://proxy?server=5.222.76.65&port=8443&secret=1603010200010001fc030386e24c3add
-
-# ✅ [basic   ] port= 8443  5.222.77.55
-tg://proxy?server=5.222.77.55&port=8443&secret=1603010200010001fc030386e24c3add
-
-# ✅ [basic   ] port= 8443  85.133.196.40
-tg://proxy?server=85.133.196.40&port=8443&secret=104462821249bd7ac519130220c25d09
-
-# ✅ [basic   ] port= 8443  85.133.199.19
-tg://proxy?server=85.133.199.19&port=8443&secret=104462821249bd7ac519130220c25d09
-
-# ✅ [basic   ] port= 8443  85.133.219.30
-tg://proxy?server=85.133.219.30&port=8443&secret=104462821249bd7ac519130220c25d09
-
-# ✅ [basic   ] port= 8443  89.34.219.173
-tg://proxy?server=89.34.219.173&port=8443&secret=95289ad6fde8e311b3b3e2747d083a9f
