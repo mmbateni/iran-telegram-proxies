@@ -197,9 +197,8 @@ def normalize_secret(secret: str) -> str | None:
     return None
 
 def _make_clean_url(server: str, port: int, secret: str) -> str:
-    """Return a tg://proxy link — opens the Telegram app directly, no browser
-    and no t.me (which is blocked in Iran) involved."""
-    return (f"tg://proxy?server={quote(server, safe='.-:[]')}"
+    """Build the HTTPS link shared by the text list and both HTML actions."""
+    return (f"https://t.me/proxy?server={quote(server, safe='.-:[]')}"
             f"&port={port}&secret={secret}")
 
 def _build(server: str | None, port_s, secret: str | None) -> dict | None:
@@ -227,7 +226,7 @@ def _build(server: str | None, port_s, secret: str | None) -> dict | None:
 def parse_proxy(line: str) -> dict | None:
     """
     Parse a tg://proxy?... or https://t.me/proxy?... line.
-    Returns a dict with keys: raw (clean tg:// URL), server, port, secret (hex).
+    Returns a dict with keys: raw (HTTPS t.me URL), server, port, secret (hex).
     """
     line = line.strip()
     m = _PROXY_RE.search(line)
@@ -353,7 +352,7 @@ def write_txt(proxies: list[dict], path: str) -> None:
     lines = [
         f"# Telegram MTProto proxies — {len(proxies)} selected — {now}",
         f"# Source: {USED_SOURCE or 'n/a'}",
-        f"# Tap a tg:// link (or open the HTML page) to add the proxy in Telegram",
+        f"# Open a link in your browser or Telegram to add the proxy",
         f"# Legend: ✅ alive (TCP responded)  ⚠ unverified (TCP timeout)",
         "",
     ]
@@ -379,8 +378,6 @@ def write_html(proxies: list[dict], path: str) -> None:
         type_badge = f'<span class="badge type-{stype}">{stype}</span>'
         server_esc = html_module.escape(p["server"])
         raw_esc    = html_module.escape(p["raw"])
-        # tg:// hands the proxy straight to the Telegram app (no browser hop,
-        # no t.me). No target="_blank": a new tab would stay blank.
         rows.append(f"""
 <tr>
 <td class="num">{i}</td>
@@ -458,8 +455,7 @@ table {{ font-size: .78rem; }}
 <p class="meta">
 {len(proxies)} proxies selected · Updated {now} ·
 Source: <a href="{html_module.escape(USED_SOURCE)}">{html_module.escape(USED_SOURCE.split('githubusercontent.com/')[-1] or 'n/a')}</a><br>
-Tap <b>Connect in Telegram</b> — the Telegram app opens and asks to enable the proxy.
-On desktop, the browser may first ask to allow opening Telegram.
+Tap <b>Connect in Telegram</b> to open the proxy link. Your browser may ask to open Telegram.
 </p>
 <table>
 <thead>

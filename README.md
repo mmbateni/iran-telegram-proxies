@@ -11,12 +11,12 @@ their ISP currently blocks.
 ## Quick start for users
 
 **One-tap (phone)**
-Open `[output/proxies.html](output/proxies.html)` in your phone browser
-and tap **Open in Telegram** next to any proxy.
+Open the [proxy list](https://mmbateni.github.io/iran-telegram-proxies/)
+and tap **Connect in Telegram** next to any proxy.
 
-**One-tap (copy link)**
-Open `[output/proxies.txt](output/proxies.txt)`, copy any `tg://proxy?…` line,
-then paste it into your browser's address bar while Telegram is installed.
+**Copy a link**
+Tap **Copy link** on the page or copy a `https://t.me/proxy?server=…` line
+from the [plain text list](https://mmbateni.github.io/iran-telegram-proxies/proxies.txt).
 
 **Manual setup**
 Go to Telegram → Settings → Data and Storage → Proxy → Add Proxy → MTProto

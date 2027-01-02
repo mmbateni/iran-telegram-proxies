@@ -5,6 +5,10 @@ concurrency:
   cancel-in-progress: false
 
 on:
+  # Publish the converted list once without selecting a new set of proxies.
+  push:
+    branches: [main]
+    paths: [output/proxies.html]
   schedule:
     # Run every 24 hours (00:00 UTC)
     - cron: "0 0 * * *"
@@ -38,11 +42,13 @@ jobs:
           fetch-depth: 0
 
       - name: Set up Python 3.12
+        if: github.event_name != 'push'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Determine parameters
+        if: github.event_name != 'push'
         id: params
         run: |
           COUNT="${{ github.event.inputs.count || '100' }}"
@@ -54,6 +60,7 @@ jobs:
           echo "no_check=$NO_CHECK_FLAG" >> "$GITHUB_OUTPUT"
 
       - name: Run selector
+        if: github.event_name != 'push'
         run: |
           python select_proxies.py \
             --count ${{ steps.params.outputs.count }} \
@@ -64,6 +71,7 @@ jobs:
             ${{ steps.params.outputs.no_check }}
 
       - name: Commit if changed
+        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -89,9 +97,7 @@ jobs:
           echo "Failed to push after retries." >&2
           exit 1
 
-      # raw.githubusercontent.com serves files as plain text, so links there
-      # are never clickable. GitHub Pages serves real HTML, where the
-      # tg://proxy buttons open the Telegram app directly.
+      # Publish the clickable t.me links and the matching plain text list.
       # One-time setup: Settings → Pages → Source: "GitHub Actions".
       - name: Prepare Pages site
         run: |
