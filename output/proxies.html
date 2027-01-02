@@ -19,7 +19,7 @@ font-family: system-ui, sans-serif; font-size: 14px;
 padding: 1.5rem;
 }
 h1 { font-size: 1.4rem; margin-bottom: .3rem; }
-.meta { color: var(--muted); font-size: .85rem; margin-bottom: 1.5rem; }
+.meta { color: var(--muted); font-size: .85rem; margin-bottom: 1rem; }
 .meta a { color: var(--btn); }
 table { width: 100%; border-collapse: collapse; }
 th, td { padding: .55rem .75rem; border-bottom: 1px solid var(--border); text-align: left; }
@@ -46,14 +46,23 @@ text-decoration: none; border: none; margin-right: .4rem;
 .open:hover { background: #2563eb; }
 .copy { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
 .copy:hover { background: var(--border); }
+#copy-all {
+display: inline-flex; align-items: center; gap: .5rem;
+min-height: 44px; padding: .65rem 1rem; margin: 0 0 1rem;
+background: #2563eb; color: #fff; font: 600 .9rem system-ui, sans-serif;
+}
+#copy-all:hover { background: #1d4ed8; }
+#copy-all:disabled { opacity: .6; cursor: default; }
+#toast.error { background: #b91c1c; }
 #toast {
 position: fixed; bottom: 1.5rem; right: 1.5rem;
-background: #22c55e; color: #fff; padding: .6rem 1.2rem;
+background: #15803d; color: #fff; padding: .6rem 1.2rem;
 border-radius: 8px; font-weight: 600; opacity: 0;
 transition: opacity .3s; pointer-events: none;
 }
 #toast.show { opacity: 1; }
 @media (max-width: 600px) {
+#copy-all { width: 100%; justify-content: center; }
 .server { display: none; }
 table { font-size: .78rem; }
 }
@@ -66,6 +75,13 @@ table { font-size: .78rem; }
 Source: <a href="https://raw.githubusercontent.com/SoliSpirit/mtproto/master/all_proxies.txt">SoliSpirit/mtproto/master/all_proxies.txt</a><br>
 Tap <b>Connect in Telegram</b> to open the proxy link. Your browser may ask to open Telegram.
 </p>
+<button type="button" id="copy-all" class="btn" disabled>
+<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="8" y="8" width="13" height="13" rx="2"/>
+<path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/>
+</svg>
+<span>Copy all links</span>
+</button>
 <table>
 <thead>
 <tr>
@@ -1078,22 +1094,49 @@ Tap <b>Connect in Telegram</b> to open the proxy link. Your browser may ask to o
 </tr>
 </tbody>
 </table>
-<div id="toast">Copied!</div>
+<div id="toast" role="status"></div>
 <script>
-function copyText(text) {
-const done = () => {
-const t = document.getElementById('toast');
-t.classList.add('show');
-setTimeout(() => t.classList.remove('show'), 1800);
-};
-if (navigator.clipboard && window.isSecureContext) {
-navigator.clipboard.writeText(text).then(done);
-} else {
-const ta = document.createElement('textarea');
-ta.value = text; document.body.appendChild(ta); ta.select();
-try { document.execCommand('copy'); done(); } catch (e) {}
-ta.remove();
+const copyAll = document.getElementById('copy-all');
+const links = Array.from(document.querySelectorAll('tbody button[data-link]'), btn => btn.dataset.link);
+if (links.length) {
+  const count = links.length + (links.length === 1 ? ' link' : ' links');
+  copyAll.querySelector('span').textContent = links.length === 1 ? 'Copy 1 link' : 'Copy all ' + count;
+  copyAll.disabled = false;
+  copyAll.addEventListener('click', () => copyText(links.join('\n'), 'Copied ' + count));
 }
+
+let toastTimer;
+function showToast(message, failed = false) {
+  const toast = document.getElementById('toast');
+  toast.textContent = message;
+  toast.classList.toggle('error', failed);
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), failed ? 4000 : 1800);
+}
+
+async function copyText(text, message = 'Copied!') {
+  if (navigator.clipboard && window.isSecureContext) {
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast(message);
+      return;
+    } catch {
+      // Try the selection fallback when clipboard access is denied.
+    }
+  }
+  const active = document.activeElement;
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.readOnly = true;
+  ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+  document.body.appendChild(ta);
+  ta.select();
+  let copied = false;
+  try { copied = document.execCommand('copy'); } catch {}
+  ta.remove();
+  if (active) active.focus({ preventScroll: true });
+  showToast(copied ? message : 'Copy failed. Allow clipboard access and try again.', !copied);
 }
 </script>
 </body>
